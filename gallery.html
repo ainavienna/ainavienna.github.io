@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>AINA Gallery | Austria India Network Association</title>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <style>
+    .gallery-page {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 60px 20px;
+    }
+
+    .gallery-header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .gallery-header h1 {
+      color: var(--navy);
+      margin-bottom: 15px;
+    }
+
+    .gallery-header p {
+      color: var(--muted);
+      line-height: 1.8;
+    }
+
+    .gallery-category {
+      margin-bottom: 55px;
+    }
+
+    .gallery-category-title {
+      color: var(--navy);
+      font-size: 28px;
+      margin-bottom: 30px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--border);
+    }
+
+    .gallery-event {
+      margin-bottom: 35px;
+    }
+
+    .gallery-event h3 {
+      color: var(--burgundy);
+      margin-bottom: 18px;
+      font-size: 20px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .gallery-item {
+      margin: 0;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      overflow: hidden;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.03);
+    }
+
+    .gallery-item figcaption {
+      padding: 14px;
+      color: var(--text);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .gallery-empty {
+      background: var(--light);
+      color: var(--muted);
+      padding: 35px 20px;
+      text-align: center;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    .gallery-footer-link {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 800px) {
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 550px) {
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery-item img {
+        height: 240px;
+      }
+
+      .gallery-category-title {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">AINA</a>
+
+      <nav class="main-nav">
+        <a href="index.html">About</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Gallery -->
+  <main class="gallery-page">
+
+    <div class="gallery-header">
+      <h1>AINA Gallery</h1>
+      <p>
+        Moments, memories and connections across our community.
+      </p>
+    </div>
+
+    <!-- COMMUNITY -->
+    <section class="gallery-category">
+      <h2 class="gallery-category-title">Community</h2>
+
+      <!-- First Brunch -->
+      <div class="gallery-event">
+        <h3>First Brunch</h3>
+
+        <div class="gallery-empty">
+          Photos will be added here.
+        </div>
+      </div>
+
+      <!-- Christmas Market Hopping -->
+      <div class="gallery-event">
+        <h3>Christmas Market Hopping</h3>
+
+        <div class="gallery-grid">
+
+          <figure class="gallery-item">
+            <img
+              src="assets/images/Christmas%20Market01.jpg"
+              alt="AINA Christmas Market Hopping in Vienna"
+              loading="lazy"
+            >
+            <figcaption>Christmas Market Hopping · Vienna</figcaption>
+          </figure>
+
+          <!-- Add more Christmas Market photographs here -->
+
+        </div>
+      </div>
+
+      <!-- Potluck -->
+      <div class="gallery-event">
+        <h3>Potluck at Dr. Sengupta’s</h3>
+
+        <div class="gallery-empty">
+          Photos will be added here.
+        </div>
+      </div>
+
+    </section>
+
+    <!-- OUT & ABOUT -->
+    <section class="gallery-category">
+      <h2 class="gallery-category-title">Out &amp; About</h2>
+
+      <div class="gallery-event">
+        <h3>2000 Years in 2 Hours – Vienna City Walk</h3>
+
+        <div class="gallery-empty">
+          Photos will be added here.
+        </div>
+      </div>
+
+      <div class="gallery-event">
+        <h3>Indian Film Festival 2026</h3>
+
+        <div class="gallery-empty">
+          Photos will be added here.
+        </div>
+      </div>
+
+      <div class="gallery-event">
+        <h3>Independence Day Celebration</h3>
+
+        <div class="gallery-empty">
+          Photos will be added here.
+        </div>
+      </div>
+
+    </section>
+
+    <!-- DIALOGUES -->
+    <section class="gallery-category">
+      <h2 class="gallery-category-title">Dialogues</h2>
+
+      <div class="gallery-event">
+        <h3>Long Night of Research – Vienna BioCenter</h3>
+
+        <div class="gallery-empty">
+          Photos will be added here.
+        </div>
+      </div>
+
+      <div class="gallery-event">
+        <h3>TU India Science Day</h3>
+
+        <div class="gallery-empty">
+          Photos will be added here.
+        </div>
+      </div>
+
+    </section>
+
+    <!-- PERSPECTIVES -->
+    <section class="gallery-category">
+      <h2 class="gallery-category-title">Perspectives</h2>
+
+      <div class="gallery-event">
+        <h3>AINA at the United Nations</h3>
+
+        <div class="gallery-empty">
+          Photos will be added here.
+        </div>
+      </div>
+
+      <div class="gallery-event">
+        <h3>Interaction with Dr. Pradeep Monga</h3>
+
+        <div class="gallery-empty">
+          Photos will be added here.
+        </div>
+      </div>
+
+    </section>
+
+    <div class="gallery-footer-link">
+      <a class="button" href="index.html">Back to Home</a>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>Austria India Network Association</p>
+      <p>Connecting People, Cultures &amp; Opportunities</p>
+      <p><a href="gallery.html">Gallery</a></p>
+      <p>© 2026 AINA. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
